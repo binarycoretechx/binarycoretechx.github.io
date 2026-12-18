@@ -1,0 +1,7 @@
+title: Binary Core
+description: Independent developer of productivity plugins for JetBrains IDEs.
+theme: jekyll-theme-cayman
+markdown: kramdown
+
+plugins:
+  - jekyll-seo-tag
